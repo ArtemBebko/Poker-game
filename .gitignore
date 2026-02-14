@@ -1,0 +1,29 @@
+# Visual Studio cache
+.vs/
+ipch/
+
+# Build folders
+Debug/
+Release/
+x64/
+x86/
+build/
+
+# Visual Studio debug files
+*.pdb
+*.obj
+*.ilk
+*.exe
+*.lib
+*.dll
+
+# Python cache
+__pycache__/
+*.pyc
+
+# backups
+*.bkp
+
+# system
+.DS_Store
+Thumbs.db

@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Source Files\Combinations">
+      <UniqueIdentifier>{7ef9424c-728e-43df-be23-796ea876d16a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Combinations\Rank">
+      <UniqueIdentifier>{b2553f21-a296-4144-8953-c11de98c9324}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Combinations\FiveCards">
+      <UniqueIdentifier>{9a2ec89a-5f10-4455-bcc7-83e50c8a1fc0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\CombinationDraws">
+      <UniqueIdentifier>{1557316b-c91e-4bed-b2fd-28ab87668ccf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\CombinationDraws\FiveCard">
+      <UniqueIdentifier>{ea89b56c-d833-4317-981a-7f9997749a46}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\PokerPlayer">
+      <UniqueIdentifier>{07b6047d-2193-44c8-99a2-71ceed38b72a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\PokerPlayer\Bot">
+      <UniqueIdentifier>{f9b878cd-c5d9-4977-8bbb-044d5f55ad33}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\PokerPlayer\Human">
+      <UniqueIdentifier>{60ff4ad7-99e1-4a66-94aa-88417ed2e031}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Cards">
+      <UniqueIdentifier>{86fa1642-15bc-4493-a63c-45e1970fc570}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameComponents">
+      <UniqueIdentifier>{db485ae7-ed22-4e64-b1c6-0fe6a82f0d95}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameComponents\Diller">
+      <UniqueIdentifier>{0f46d481-2b5d-4643-9e3d-b308598c0200}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameComponents\PokerPlayersStack">
+      <UniqueIdentifier>{5fa2fa7c-d1fa-4bdf-9279-61544cf75a4a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Poker">
+      <UniqueIdentifier>{e56ba469-353d-42d6-9174-a0502b87f34e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Poker\Pybind11 Binding">
+      <UniqueIdentifier>{716d0bff-29f3-493a-a02c-6f93e05b3326}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="CardsSource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="PokerComponentsSource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="PokerPlayersSource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CardCombinationsSource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CardCombinationDrawsSource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DillerSource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="PokerPlayersStackSource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="CardCombinationsRealization.cpp">
+      <Filter>Source Files\Combinations</Filter>
+    </ClCompile>
+    <ClCompile Include="FiveCardCombinationsRealization.cpp">
+      <Filter>Source Files\Combinations\FiveCards</Filter>
+    </ClCompile>
+    <ClCompile Include="RankCardCombinationsRealization.cpp">
+      <Filter>Source Files\Combinations\Rank</Filter>
+    </ClCompile>
+    <ClCompile Include="CardCombinationDrawsRealization.cpp">
+      <Filter>Source Files\CombinationDraws</Filter>
+    </ClCompile>
+    <ClCompile Include="FiveCardCombinationDrawsRealization.cpp">
+      <Filter>Source Files\CombinationDraws\FiveCard</Filter>
+    </ClCompile>
+    <ClCompile Include="PokerBotRealization.cpp">
+      <Filter>Source Files\PokerPlayer\Bot</Filter>
+    </ClCompile>
+    <ClCompile Include="HumanPlayerRealization.cpp">
+      <Filter>Source Files\PokerPlayer\Human</Filter>
+    </ClCompile>
+    <ClCompile Include="PokerPlayersRealization.cpp">
+      <Filter>Source Files\PokerPlayer</Filter>
+    </ClCompile>
+    <ClCompile Include="CardsRealization.cpp">
+      <Filter>Source Files\Cards</Filter>
+    </ClCompile>
+    <ClCompile Include="DillerRealization.cpp">
+      <Filter>Source Files\GameComponents\Diller</Filter>
+    </ClCompile>
+    <ClCompile Include="PokerPlayersStackRealization.cpp">
+      <Filter>Source Files\GameComponents\PokerPlayersStack</Filter>
+    </ClCompile>
+    <ClCompile Include="Pybind11Bind.cpp">
+      <Filter>Source Files\Poker\Pybind11 Binding</Filter>
+    </ClCompile>
+    <ClCompile Include="Main.cpp">
+      <Filter>Source Files\Poker</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
